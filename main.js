@@ -15,4 +15,9 @@ decrementBtn.addEventListener("click", () => {
   counter--;
   counterEl.textContent = counter;
 
+  if (counter < 0) {
+    counter = 0;
+    counterEl.textContent = counter;
+  }
+
 });
