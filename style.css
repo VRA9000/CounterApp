@@ -41,6 +41,15 @@ body {
 }
 
 .buttons #increment-btn {
+  padding: 10px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  background-color: darkred;
+
+}
+
+.buttons #decrement-btn {
   background-color: darkgreen;
   padding: 10px;
   color: white;
@@ -49,15 +58,6 @@ body {
 
 }
 
-.buttons #decrement-btn {
-  background-color: darkred;
-  padding: 10px;
-  color: white;
-  border: none;
-  cursor: pointer;
-
-}
-
-.buttons button:hover{
+.buttons button:hover {
   opacity: 70%;
 }
