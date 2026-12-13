@@ -10,6 +10,11 @@ let counter = 0;
 incrementBtn.addEventListener("click", () => {
   counter++;
   counterEl.textContent = counter;
+
+  if (counter == 100) {
+    counter = 0;
+    counterEl.textContent = counter;
+  }
 });
 
 /* setInterval(() => {
