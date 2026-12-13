@@ -1,0 +1,14 @@
+'use strict';
+
+let counter = document.getElementById('counter');
+let incrementBtn = document.getElementById('increment-btn');
+let decrementBtn = document.getElementById('decrement-btn');
+
+incrementBtn.addEventListener("click", () => {
+  counter++;
+});
+
+decrementBtn.addEventListener("click", () => {
+  counter--;
+
+});
